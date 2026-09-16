@@ -2,7 +2,7 @@
 
 ## About Me
 
-I'm a Junior Software Developer from Uganda passionate about building practical software solutions that solve real-world problems.
+I'm a Software Developer/AI engineer from Uganda passionate about building practical software solutions that solve real-world problems.
 
 Currently, I'm focused on:
 
